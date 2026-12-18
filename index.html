@@ -1,0 +1,637 @@
+<!DOCTYPE HTtml>
+<html lang="en">
+  <head>
+    <meta charset ="UTF-8"/>
+    <meta name ="viewport", content="width=device-width, initial scale1.0" />
+    <title>Victor Donald | IT Support, Security &amp; Operations Portfoilo </title>
+    <style>
+      :root {
+        --bg: #ffffff;
+        --bg-alt: #f8fafc;
+        --text: #0f1720;
+        --muted: #475569;
+        --border: #e2e8f0;
+        --accent: #1e3a8a;
+        --accent-hover: #172554;
+        --badge-bg: #eff6ff; 
+        --badge-text: #1e40af;
+      }
+      *{
+        border-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: system-ui, -apple-system, Blink MacSystemFont, "Segoe UI", Roboto, sans serif;
+        bacckground-color= var(--bg);
+        color= var(--text);
+        line-height: 1.6;
+        }
+      .container {
+        max-width: 1000px;
+        margin:0 auto;
+        padding: 0 20px;  
+      }
+      /* Header & Navigation */
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: rgba(255,255,255, 0.96);
+        backdrop-filter: blur(6px);
+        border-bottom: 1px, solid var(--border);
+      }
+      .nav-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        min-height: 64px;
+        }
+      .brand{
+        font-weight:700;
+        font-size: 1.05rem;
+        color: var(--text);
+        text-decoration: none;
+        nav a{
+          text-decoration: none;
+          color: var(--muted);
+          font-size: 0.94rem;
+          font-weight: 500;
+        }
+        nav a:hover, nav a:focus-visible {
+          color: var(--accent);
+          }
+        .hero {
+          padding: 64px, .58px;
+          background: var(--bg-alt);
+          botder-bottom: 1px solid var(--border);
+          }
+        .eyebrow {
+          font-size: 0.85rem;
+          font-weight: 700;
+          letter-spacing: 0.02rem;
+          color: var(--accent);
+          margin-bottom: 12px;
+        }
+        h1 {
+          font-size: clamp(1.94rem, 4vw, 2.7 rem);
+          line-height: 1.18;
+          max-width: 26ch;
+          margin-bottom: 16px;
+        }
+        .hero-summary {
+          max-width: 68ch;
+          color: var(--muted);
+          font-size: 1.04rem;
+          margin-bottom: 24px;
+        }
+        .btn-row {
+          display:flex;
+          flex-wrap: wrap;
+          gap: 12px;
+        }
+        .btn {
+          display: inline-block;
+          padding: 10px 18px;
+          border-radius: 6px;
+          font-size: 0.95rem;
+          font-weight 600;
+          text-decoration: none;
+          border: 1px solid transparent;
+          cursur: pointer;
+        }
+        ,btn-primary {
+           background: var(--accent);
+          color: #ffffff;
+        }
+        .btn-primar:hover {
+          background: var(--accent-hover)
+        }
+        .btn-secondary {
+          baxkground: #ffffff;
+          color: var(--text);
+          borde-color: var(--border);
+        }
+        .btn-secondary:hover {
+         border-color: var(--accent);
+          color: var(--accent);
+        }
+        /*Section*/
+        section {
+          padding: 56px 0;
+        }
+        .section-alt {
+          backround: var(--bg-alt);
+          bodrer-top: 1px solid var(--border);
+          border-bottom: 1px solid var(--border);
+        }
+        section-header {
+         display: flex;
+          flex-wrap: wrap;
+          justify-content: space-between;
+          align-items: flex-end;
+          gap: 16px;
+          margin-bottom: 64px;
+        }
+        h2 {
+          font-size: 1.55rem;
+          line-height: 1.25;
+          margin-bottom: 6px;
+        }
+        .section-subtitle {
+          color: var(--muted);
+          max-width: 64ch;
+        }
+        /*Filter Controls*/
+        .filter-group {
+          display:flex;
+          flex-wrap:wrap;
+          gap: 8px
+        }
+        .filter-btn {
+          padding: 7px 14px;
+          bborder-radius: 999px;
+          border: 1px solid var(--border);
+          background: #ffffff;
+          color: var(--muted);
+          font-size: 0.88rem;
+          font-weight: 600;
+          cursor: pointer;
+        }
+        .filter-btn.active, .filter-btn:hover {
+          baxkground: var(--accent)
+          color: #ffffff;
+        border-color: var(--accent);
+        }
+        /*Cards & Grids*/
+      .grid-2 {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+      }
+      .grid-3 {
+        display:grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 18px;
+      }
+      .card {
+        background: #ffffff;
+        border: 1px solid var(--border);
+        botrder-radius: 8px;
+        padding: 22px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .card-meta {
+        font-size: 0.8rem;
+        font-weight: 700;
+        color: var(--accent);
+        text-transformat: uppercase;
+        letter-spacing: 0.03em;
+        margin-bottom: 6px;
+      }
+      .card h3 {
+        font-size: 1,12rem;
+        margin-bottom: 8px;
+      }
+      .card p {
+        color: var(-muted);
+        font-size: 0.96rem;
+        margin-bottom: 12px;
+      }
+      .card ul {
+        padding-left: 18px;
+        color: var(--muted);
+        font-size: 0.93rem;
+        margin-bottom: 14px;
+      }
+      .card li{
+        margin-bottom: 5px;
+      }
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-bottom: 14px;
+      }
+      .tag {
+        background: var(--badge-bg);
+        color: var(--bade-text);
+        font-size: 0.78rem;
+        font-weight: 600px;
+        padding: 3px 9px;
+        border-radius: 4px;
+      }
+      .card-links {
+        font-weight: 600;
+        color: var(--accent);
+        text-decoration: none;
+        font-size: 0.92rem;
+        
+      }
+      .card-link:hover {
+        text-decoration: underline;
+      }
+      .hidden-item {
+        display: none;
+      }
+      /*Credentials List*/
+      .cred-list{
+        dusplay: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240, 1fr);
+        gap: 16px;
+        margin-bottom: 16px;
+      }
+      .cred-item {
+        background: #ffffff;
+        bprder: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 18px;
+      }
+      .cred-item strong {
+        display: block;
+        font-size: 1rem;
+        margin-bottom: 4px;
+      }
+      .cred-item span {
+      display: blocked;
+        color: var(--muted)
+        font-size0.9rem;
+      }
+      /*Footer*/
+      footer {
+        bacjground: #ffffff;
+        border-top: 1px solid var(--border);
+        padding 36px 0 px;
+      }
+      .footer-box {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+      }
+      .footer-links{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px;
+      }
+      .footer-links a {
+        color: var(--accent);
+        font-weight: 600;
+        text-decoration: none;
+        font-size:0.95ewm
+        
+      }
+      .footer-links a:hover {
+        text-decoration: underline;
+      }
+      .muted {
+        color: var(--muted);
+        font-size:0.92rem;
+      }
+      
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container nav-bar" >
+        <a class="brand" href="#top">Victor Donald</a>
+        <nav aria-label="Primary"> 
+        <ul>
+        <li><a href="#portfolio">Portfolio &amp; Case Study </a> </li>
+        <li><a href="#credentials">Credentiald </a>/li>
+        <li><a href="#Links">GitHub</a></li> 
+        <li> <a href="#contacts">Contacts</a> </li>
+          </ul>
+        </nav>
+       </div>
+    </header>
+    <main id="top">
+      <!--Hero Section -->
+      <section class="hero">
+        <div class="container"> 
+        <p class="eyebrow"> IT Suppport &amp; Security &bull; Customer Service &amp; Administrator</p>
+          <h1>Reliable Troubleshooting, Security Awareness &amp; High-Accuracy Operations </h1>
+          <p class= "hero-summary"> 
+          Experienced across enterptise identity and endpoint support, high-volume customer assistance, benefits navigation,  
+          accurate database and record management, and administrative coordination.  Focus on resolving issues throughly,
+          safeguarding systems and data, and keeping teams, and csustomer supported.
+          </p>
+          <div ckass="btn-row">
+          <a class ="btn btn-primary  href="#portfoilo" onclick="setTrack('all')">Browse All Works</a>
+          <a class="btn btn-secondary" href="https://victor-donald.github.io/Victor-Donald-Professional-Website/#resume" target="_blank" rel="noopener">View Resume</a>
+             <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+          </div>
+        </div>
+      </section>
+       <!-- Filterable Portfolio & Case Studies -->
+    <section id="portfolio">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Technical Labs &amp; Operations Case Studies</h2>
+            <p class="section-subtitle">
+              Filter by track to review hands-on IT and security work or customer service and administrative outcomes.
+            </p>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter by role track">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="it-security">IT &amp; Security</button>
+            <button type="button" class="filter-btn" data-filter="service-admin">Customer Service &amp; Admin</button>
+          </div>
+        </div>
+
+        <div class="grid-2" id="cards-grid">
+          <!-- IT & Security 1 -->
+          <article class="card" data-track="it-security">
+            <div>
+              <div class="card-meta">Identity &amp; Infrastructure</div>
+              <h3>Active Directory Domain Deployment</h3>
+              <p>Built and configured a Windows Server Active Directory Domain Services (AD DS) environment simulating enterprise user lifecycle management and access control.</p>
+              <ul>
+                <li>Designed an Organizational Unit (OU) hierarchy across departments and roles.</li>
+                <li>Provisioned user accounts, security groups, and Group Policy Objects (GPOs) for password complexity and drive mapping.</li>
+                <li>Verified DNS resolution and domain-joined client authentication workflows.</li>
+              </ul>
+            </div>
+            <div>
+              <div class="tags">
+                <span class="tag">Windows Server</span>
+                <span class="tag">Active Directory</span>
+                <span class="tag">GPO</span>
+                <span class="tag">DNS</span>
+              </div>
+              <a class="card-link" href="https://victor-donald.github.io/IT-Home-Labs/" target="_blank" rel="noopener">Explore IT Home Labs &rarr;</a>
+            </div>
+          </article>
+
+          <!-- IT & Security 2 -->
+          <article class="card" data-track="it-security">
+            <div>
+              <div class="card-meta">Cloud Administration</div>
+              <h3>Microsoft 365 Tenant Administration</h3>
+              <p>Administered a cloud productivity tenant covering user onboarding, license allocation, and security baseline configuration.</p>
+              <ul>
+                <li>Managed user accounts, shared mailboxes, and distribution lists in the Microsoft 365 Admin Center.</li>
+                <li>Assigned subscription licenses and enforced Multi-Factor Authentication (MFA) policies.</li>
+                <li>Configured self-service password reset (SSPR) workflows to help reduce Tier 1 ticket volume.</li>
+              </ul>
+            </div>
+            <div>
+              <div class="tags">
+                <span class="tag">Microsoft 365</span>
+                <span class="tag">Entra ID</span>
+                <span class="tag">MFA &amp; SSPR</span>
+                <span class="tag">Exchange Online</span>
+              </div>
+              <a class="card-link" href="https://victor-donald.github.io/IT-Home-Labs/" target="_blank" rel="noopener">Explore IT Home Labs &rarr;</a>
+            </div>
+          </article>
+
+          <!-- IT & Security 3 -->
+          <article class="card" data-track="it-security">
+            <div>
+              <div class="card-meta">SSO &amp; Endpoint Management</div>
+              <h3>Okta SAML SSO &amp; MDM Integration</h3>
+              <p>Integrated cloud identity federation and mobile device enrollment workflows to support streamlined authentication and endpoint readiness.</p>
+              <ul>
+                <li>Configured Okta SAML 2.0 Single Sign-On and Just-In-Time (JIT) provisioning with Zendesk.</li>
+                <li>Tested Automated Device Enrollment (ADE) profiles linking Apple Business Manager with Jamf.</li>
+                <li>Validated authentication logs and attribute mappings during sign-in testing.</li>
+              </ul>
+            </div>
+            <div>
+              <div class="tags">
+                <span class="tag">Okta</span>
+                <span class="tag">SAML 2.0 / JIT</span>
+                <span class="tag">Zendesk</span>
+                <span class="tag">Jamf &amp; ABM</span>
+              </div>
+              <a class="card-link" href="https://victor-donald.github.io/projects.html" target="_blank" rel="noopener">View Projects &rarr;</a>
+            </div>
+          </article>
+
+          <!-- IT & Security 4 -->
+          <article class="card" data-track="it-security">
+            <div>
+              <div class="card-meta">Desktop Support &amp; Recovery</div>
+              <h3>Windows Diagnostics &amp; Recovery Runbook</h3>
+              <p>Authored standardized Tier 1 troubleshooting guides and executed OS recovery and hardware upgrades across Windows endpoints.</p>
+              <ul>
+                <li>Documented step-by-step resolution procedures for network drops, BSOD errors, and driver conflicts.</li>
+                <li>Deployed Windows 10/11 recovery images and injected drivers using DISM and PowerShell.</li>
+                <li>Performed M.2 2230 NVMe SSD upgrades and hardware verification on Surface Pro devices.</li>
+              </ul>
+            </div>
+            <div>
+              <div class="tags">
+                <span class="tag">Windows 10 / 11</span>
+                <span class="tag">PowerShell &amp; DISM</span>
+                <span class="tag">Hardware Diagnostics</span>
+              </div>
+              <a class="card-link" href="https://victor-donald.github.io/IT-Home-Labs/" target="_blank" rel="noopener">Explore IT Home Labs &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Service & Admin 1 -->
+          <article class="card" data-track="service-admin">
+            <div>
+              <div class="card-meta">Benefits Administration &amp; Support</div>
+              <h3>Optimizing the Open Enrollment Experience</h3>
+              <p>Supported consumers during high-volume corporate open enrollment periods across medical, dental, and vision plan selections.</p>
+              <ul>
+                <li>Guided 100+ consumers through online enrollment flows and resolved 10+ daily inquiries with 100% accuracy.</li>
+                <li>Translated dense coverage rules and eligibility details into clear, actionable guidance.</li>
+                <li>Maintained accurate daily interaction logs aligned with confidentiality and quality standards.</li>
+              </ul>
+            </div>
+            <div>
+              <div class="tags">
+                <span class="tag">100+ Enrolled</span>
+                <span class="tag">10+ Daily Resolutions</span>
+                <span class="tag">100% Accuracy</span>
+              </div>
+              <a class="card-link" href="https://victor-donald.github.io/customer-service-portfolio/index.html" target="_blank" rel="noopener">View Customer Service Portfolio &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Service & Admin 2 -->
+          <article class="card" data-track="service-admin">
+            <div>
+              <div class="card-meta">Systems &amp; Data Organization</div>
+              <h3>Remote Infrastructure &amp; Structured Records</h3>
+              <p>Configured cloud workspace access and built organized health information records and web/mobile data workflows.</p>
+              <ul>
+                <li>Configured Amazon WorkSpaces instances to support secure remote staff access.</li>
+                <li>Structured and cataloged 100+ health information records across a database and web platform.</li>
+                <li>Advised on Bluetooth data integration supporting mobile application workflows.</li>
+              </ul>
+            </div>
+            <div>
+              <div class="tags">
+                <span class="tag">100+ Records</span>
+                <span class="tag">Amazon WorkSpaces</span>
+                <span class="tag">Data Integrity</span>
+              </div>
+              <a class="card-link" href="https://victor-donald.github.io/customer-service-portfolio/index.html" target="_blank" rel="noopener">View Customer Service Portfolio &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Service & Admin 3 -->
+          <article class="card" data-track="service-admin">
+            <div>
+              <div class="card-meta">Program Administration &amp; Outreach</div>
+              <h3>Member Engagement &amp; High-Volume Data Audits</h3>
+              <p>Supported national survey and educational initiatives with accurate member records and outreach communications.</p>
+              <ul>
+                <li>Engaged 50+ active program members with clear program guidance and outreach materials.</li>
+                <li>Updated and audited 60&ndash;100 member records daily (4 days/week) with 100% verified accuracy.</li>
+                <li>Organized multi-year data variables supporting 2020&ndash;2022 NCLEX HBCU reporting.</li>
+              </ul>
+            </div>
+            <div>
+              <div class="tags">
+                <span class="tag">60&ndash;100 Records / Day</span>
+                <span class="tag">50+ Members</span>
+                <span class="tag">100% Accuracy</span>
+              </div>
+              <a class="card-link" href="https://victor-donald.github.io/customer-service-portfolio/index.html" target="_blank" rel="noopener">View Customer Service Portfolio &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Service & Admin 4 -->
+          <article class="card" data-track="service-admin">
+            <div>
+              <div class="card-meta">Facility Logistics &amp; Operations</div>
+              <h3>High-Volume Scheduling &amp; Visitor Support</h3>
+              <p>Delivered front-line support and managed real-time scheduling and logistics in a busy institutional environment.</p>
+              <ul>
+                <li>Assisted 50&ndash;69 daily visitors with equipment support, reservations, and prompt issue resolution.</li>
+                <li>Coordinated daily facility schedules and reservation records to prevent conflicts and delays.</li>
+                <li>Promoted campus events and programs to students, faculty, and community stakeholders.</li>
+              </ul>
+            </div>
+            <div>
+              <div class="tags">
+                <span class="tag">50&ndash;69 Daily Visitors</span>
+                <span class="tag">Scheduling &amp; Logistics</span>
+                <span class="tag">Stakeholder Support</span>
+              </div>
+              <a class="card-link" href="https://victor-donald.github.io/customer-service-portfolio/index.html" target="_blank" rel="noopener">View Customer Service Portfolio &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Credentials -->
+    <section id="credentials" class="section-alt">
+      <div class="container">
+        <h2>Education, Coursework &amp; Credentials</h2>
+        <p class="section-subtitle">
+          Academic and technical foundation across cybersecurity, information systems, business, and IT support.
+        </p>
+        <div class="cred-list">
+          <div class="cred-item">
+            <strong>Graduate Certificate in Cybersecurity &amp; Information Assurance</strong>
+            <span>Keller Graduate School of Management &bull; In Progress (Expected Feb 2027)</span>
+          </div>
+          <div class="cred-item">
+            <strong>Master of Information Systems Management (MISM) &amp; MBA</strong>
+            <span>Graduate Degrees in Information Systems &amp; Business Administration</span>
+          </div>
+          <div class="cred-item">
+            <strong>B.S. in Network and Communication Management</strong>
+            <span>DeVry University</span>
+          </div>
+          <div class="cred-item">
+            <strong>Google IT Support Professional Certificate &amp; CompTIA A+ Study</strong>
+            <span>Foundational IT Support, Networking &amp; Troubleshooting</span>
+          </div>
+        </div>
+        <div class="btn-row" style="margin-top: 22px;">
+          <a class="btn btn-secondary" href="https://victor-donald.github.io/Cybersecurity-Professional-Website/certifications.html" target="_blank" rel="noopener">View Credentials Page</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated GitHub Pages Destinations -->
+    <section id="links">
+      <div class="container">
+        <h2>Connected Portfolio Pages</h2>
+        <p class="section-subtitle">
+          Direct links to dedicated views for full resume details, credentials, labs, projects, and customer service case studies.
+        </p>
+        <div class="grid-3" style="margin-top: 20px;">
+          <div class="card">
+            <div>
+              <h3>Resume &amp; Career Profile</h3>
+              <p>Full experience history across IT support, operations, customer service, and administrative roles.</p>
+            </div>
+            <a class="card-link" href="https://victor-donald.github.io/Victor-Donald-Professional-Website/#resume" target="_blank" rel="noopener">Open Resume &rarr;</a>
+          </div>
+          <div class="card">
+            <div>
+              <h3>IT Home Labs &amp; Projects</h3>
+              <p>Detailed walkthroughs of directory services, cloud/SSO configurations, endpoint recovery, and technical projects.</p>
+            </div>
+            <a class="card-link" href="https://victor-donald.github.io/IT-Home-Labs/" target="_blank" rel="noopener">Visit IT Home Labs &rarr;</a>
+          </div>
+          <div class="card">
+            <div>
+              <h3>Customer Service &amp; Admin</h3>
+              <p>Complete case studies covering benefits support, database precision, scheduling, and visitor operations.</p>
+            </div>
+            <a class="card-link" href="https://victor-donald.github.io/customer-service-portfolio/index.html" target="_blank" rel="noopener">Visit Service Portfolio &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact Footer -->
+  <footer id="contact">
+    <div class="container footer-box">
+      <div>
+        <strong>Victor Donald</strong>
+        <p class="muted">Seeking full-time and remote roles in SOC Analyst Tier 1, IT Security, IT Helpdesk, Customer Service &amp; Administration.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/victor-donald" target="_blank" rel="noopener">GitHub Profile</a>
+        <a href="https://victor-donald.github.io/Victor-Donald-Professional-Website/#resume" target="_blank" rel="noopener">Resume</a>
+        <a href="https://victor-donald.github.io/Cybersecurity-Professional-Website/certifications.html" target="_blank" rel="noopener">Credentials</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('#cards-grid .card');
+
+    function applyFilter(selectedTrack) {
+      filterButtons.forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.filter === selectedTrack);
+      });
+
+      cards.forEach((card) => {
+        const cardTrack = card.dataset.track;
+        const shouldShow = selectedTrack === 'all' || cardTrack === selectedTrack;
+        card.classList.toggle('hidden-item', !shouldShow);
+      });
+    }
+
+    function setTrack(track) {
+      applyFilter(track);
+    }
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => applyFilter(btn.dataset.filter));
+    });
+  </script>
+  </body>
+</html>
